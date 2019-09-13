@@ -10,6 +10,7 @@
 ## Frustrations
 * Impossible to keep track of what experience employees have
 * Deciding who is a good fit for a role takes a long time
+* Determining if their are enough employees available with the experience needed to take on some project can be hard
 
 
 # Arthur - Software Developer Employee
@@ -22,6 +23,18 @@
 
 ## Frustrations
 * Can be difficult to find someone to give guidance when stuck on an issue
+* Feels limited to work related to only a portion of their software development knowledge
+
+# Grace - Non Software Developer Manager/Team Leader
+## Background
+* Leads a team that provides some important public service
+
+## Goals
+* Maintain an efficient team
+
+## Frustrations
+* It can be difficult to figure out who has experience and skills that are valuable to the team.
+* The selection that could to fill a position can feel very limited at times.
 
 # James - Non Software Developer Employee
 ## Background
@@ -29,5 +42,8 @@
 
 ## Goals
 * Complete work in a timely manner
-* 
+* Have freedom to change positions to not get burnt out
 
+## Frustrations
+* Switching the software and programs he uses can be confusing and feel like more trouble than it's worth.
+* Wants soft skills to be recognised, making it easier to be recognised when a different opportunity arises.
