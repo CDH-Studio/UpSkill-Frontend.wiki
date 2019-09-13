@@ -1,4 +1,4 @@
-# Chad - Manager/Team Leader
+# Chad - Software Development Manager/Team Leader
 ## Background
 * Oversees the development of products and solutions.
 * Might not have a deep or all encompassing understanding of the technologies being used.
