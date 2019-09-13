@@ -12,7 +12,7 @@
 * Deciding who is a good fit for a role takes a long time
 
 
-# Software Developer Employees
+# Arthur - Software Developer Employee
 ## Background
 * Develops products and solutions - usually as a member of a team
 
@@ -23,7 +23,7 @@
 ## Frustrations
 * Can be difficult to find someone to give guidance when stuck on an issue
 
-# Non Software Developer Employees
+# James - Non Software Developer Employee
 ## Background
 * Does stuff people need to do to keep the world turning
 
