@@ -2,7 +2,7 @@ Note: This is just a dumping ground for user stories; this is not a prioritized 
 
 As a user, I want to be able to login using my AD credentials.
 
-As a user, I want to be create a create and edit a profile with most of the information automatically filled out.
+As a user, when I first sign in I want to fill in my account information. As much information as possible should be automatically filled in with suggestions.
 
 As a user, I want to be able to logout from my account.
 
@@ -21,8 +21,6 @@ As a user, I want to be able to see what skills an employee has.
 As a user, I want to be able to know whether another employee is highly skilled with a particular technology (as opposed to 'just' knowledgeable).
 
 As a user, I want to be able to edit the information (name, description, etc) for any project, with the stipulation that each change made to a project is recorded as a set of publicly viewable records.
-
-As a user, when I first sign in I want to fill in my account information. As much information should already be automatically entered as possible.
 
 As a user, I want to be able to view my personal profile when I login.
 
