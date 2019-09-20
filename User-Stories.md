@@ -1,6 +1,6 @@
 Note: This is just a dumping ground for user stories; this is not a prioritized product backlog.
 
-As a user, I want to be able to login using my CA credentials.
+As a user, I want to be able to login using my AD credentials.
 
 As a user, I want to be create a create and edit a profile with most of the information automatically filled out.
 
@@ -32,5 +32,7 @@ Other
 As an Employee, I want an application that can find skilled users so that I can collaborate and ask questions on complex topics.
 
 As an employee, I want an application that can search to find other employees with certain skills.
+
 As an employee, I want an application to show me skills other employees have so that I can ask questions about those skill areas.
+
 As a Manager, I need to find skilled employees so that I can apply them to projects that require specific skills.
