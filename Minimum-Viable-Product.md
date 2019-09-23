@@ -2,8 +2,8 @@ Features
 * A cloud website
   * Ability to log in with AD Credentials
   * Assisted profile generation - retrieve user information from
-    * manual input
-    * Automatic fill
+    * Manual input
+    * Automatic input
       * Jira
       * BitBucket
       * LinkedIn
