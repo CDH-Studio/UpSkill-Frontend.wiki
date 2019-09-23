@@ -3,7 +3,7 @@ Features
   * Ability to log in with AD Credentials
   * Assisted profile generation - retrieve user information from
     * Manual input
-    * Automatic input
+    * Automatic suggestions
       * Jira
       * BitBucket
       * LinkedIn
