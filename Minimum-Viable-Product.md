@@ -3,9 +3,10 @@ Features
   * Ability to log in with AD Credentials
   * Assisted profile generation - retrieve user information from
     * manual input
-    * Jira
-    * BitBucket
-    * LinkedIn
+    * Automatic fill
+      * Jira
+      * BitBucket
+      * LinkedIn
   * Search for users based on
     * Skills
     * Advanced options
