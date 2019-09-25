@@ -1,5 +1,7 @@
 [Home](https://github.com/CDH-Studio/UpSkill/wiki)
+
 [Project Proposal](todo)
+
 [Project Planning](todo)  
   * [Opportunity Canvas](todo) 
   * [User Personas](todo)  
@@ -28,5 +30,7 @@
    * [Tech Stack + Architecture](todo)  
    * [Domain Model](todo)
    * [Contributor Predictions](todo)
+
 [R&D](todo)  
+
 [TODO for Production](todo)   
