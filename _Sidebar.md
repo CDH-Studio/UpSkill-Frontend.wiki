@@ -6,7 +6,7 @@
   * [Opportunity Canvas](todo) 
   * [User Personas](todo)  
   * [User Stories](todo)
-  * [Minimum Viable Product](todo)
+  * [Minimum Viable Product](https://github.com/CDH-Studio/UpSkill/wiki/Minimum-Viable-Product)
   * [Product Backlog](todo)
   * [Project Website Outline](todo)
   * [Poster](todo)
