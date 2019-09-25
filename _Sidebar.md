@@ -1,6 +1,6 @@
 [Home](https://github.com/CDH-Studio/UpSkill/wiki)
 
-[Project Proposal](todo)
+[Project Proposal](https://github.com/CDH-Studio/UpSkill/wiki/Project-Proposal)
 
 [Project Planning](todo)  
   * [Opportunity Canvas](https://github.com/CDH-Studio/UpSkill/wiki/Opportunity-Canvas) 
