@@ -3,7 +3,7 @@
 [Project Proposal](todo)
 
 [Project Planning](todo)  
-  * [Opportunity Canvas](todo) 
+  * [Opportunity Canvas](https://github.com/CDH-Studio/UpSkill/wiki/Opportunity-Canvas) 
   * [User Personas](todo)  
   * [User Stories](todo)
   * [Minimum Viable Product](https://github.com/CDH-Studio/UpSkill/wiki/Minimum-Viable-Product)
