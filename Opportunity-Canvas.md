@@ -15,7 +15,7 @@
 * Manual searching through Jira, Bitbucket, LinkedIn, etc. 
 
 ## 4. Benefit / Price / Revenue
-### Benfit
+### Benefit
 * Potential to increase the speed and quality of projects by choosing the best candidates 
 
 ### Price
