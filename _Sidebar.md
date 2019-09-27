@@ -20,12 +20,12 @@
    * [Sprint 6](Sprint-6)
    * [Sprint 7](Sprint-7)  
 
-[UI Concepts](todo)
+[UI Concepts](UI-Concepts)
    * [Process Flow Diagram](Process-Flow-Diagram) 
    * [Mockups](Mockups)
    * [Design Systems](Design-Systems)   
 
-[Technical Solution Design](todo)
+[Technical Solution Design](Technical-Solution-Design)
    * [Tech Stack + Architecture](Tech Stack-Architecture)  
    * [Domain Model](Domain Model)
    * [Contributor Predictions](Contributor-Predictions)
