@@ -3,7 +3,7 @@
 [Project Proposal](Project-Proposal)
 
 [Project Planning](Project-Planning)  
-&nbsp; ↳ &nbsp; [Opportunity Canvas](Opportunity-Canvas) 
+  * [Opportunity Canvas](Opportunity-Canvas) 
   * [User Personas](User-Personas)  
   * [User Stories](User-Stories)
   * [Minimum Viable Product](Minimum-Viable-Product)
