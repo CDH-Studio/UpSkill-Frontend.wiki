@@ -4,14 +4,14 @@ September 9th to September 20thMay 6th to May 17th
 
 # Goals
 
-- [X] Come up with a project idea
+- [X] Choose the project
 - [X] Get the project idea 'approved'
-- [X] Complete discovery and ideation deliverables:
+- [X] Complete deliverables:
   - [X] Opportunity Canvas
   - [X] User Personas
   - [X] Product Backlog (User Stories)
-  - [X] Define MVP (i.e. which User Stories)
+  - [X] Define MVP
   - [X] Solution Design
-  - [X] Prototypes + Mockups
+  - [X] Prototypes
   - [X] Website
   - [X] Poster
