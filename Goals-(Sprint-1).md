@@ -9,7 +9,6 @@ September 9th to September 20thMay 6th to May 17th
 - [X] Complete discovery and ideation deliverables:
   - [X] Opportunity Canvas
   - [X] User Personas
-  - [X] User Flow Diagram
   - [X] Product Backlog (User Stories)
   - [X] Define MVP (i.e. which User Stories)
   - [X] Solution Design
