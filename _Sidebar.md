@@ -23,7 +23,6 @@
 [UI Concepts](UI-Concepts)
    * [Process Flow Diagram](Process-Flow-Diagram) 
    * [Mockups](Mockups)
-   * [Design Systems](Design-Systems)   
 
 [Technical Solution Design](Technical-Solution-Design)
    * [Tech Stack + Architecture](Tech-Stack-Architecture)  
