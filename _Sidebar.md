@@ -18,7 +18,8 @@
    * [Sprint 4](Sprint-4)
    * [Sprint 5](Sprint-5)
    * [Sprint 6](Sprint-6)
-   * [Sprint 7](Sprint-7)  
+   * [Sprint 7](Sprint-7)
+   * [Final Week](Final-Week)
 
 [UI Concepts](UI-Concepts)
    * [Process Flow Diagram](Process-Flow-Diagram) 
