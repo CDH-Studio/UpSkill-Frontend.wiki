@@ -26,8 +26,8 @@
    * [Design Systems](Design-Systems)   
 
 [Technical Solution Design](Technical-Solution-Design)
-   * [Tech Stack + Architecture](Tech Stack-Architecture)  
-   * [Domain Model](Domain Model)
+   * [Tech Stack + Architecture](Tech-Stack-Architecture)  
+   * [Domain Model](Domain-Model)
    * [Contributor Predictions](Contributor-Predictions)
 
 [R&D](R&D)  
