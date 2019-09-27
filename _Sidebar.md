@@ -1,12 +1,12 @@
 [Home](https://github.com/CDH-Studio/UpSkill/wiki)
 
-[Project Proposal](https://github.com/CDH-Studio/UpSkill/wiki/Project-Proposal)
+[Project Proposal](Project-Proposal)
 
 [Project Planning](Project-Planning)  
   * [Opportunity Canvas](Opportunity-Canvas) 
-  * [User Personas](https://github.com/CDH-Studio/UpSkill/wiki/User-Personas)  
-  * [User Stories](https://github.com/CDH-Studio/UpSkill/wiki/User-Stories)
-  * [Minimum Viable Product](https://github.com/CDH-Studio/UpSkill/wiki/Minimum-Viable-Product)
+  * [User Personas](User-Personas)  
+  * [User Stories](User-Stories)
+  * [Minimum Viable Product](Minimum-Viable-Product)
   * [Product Backlog](Product-Backlog)
   * [Project Website Outline](Project-Website-Outline)
   * [Poster](Poster)
