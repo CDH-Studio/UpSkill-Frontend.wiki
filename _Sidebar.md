@@ -27,6 +27,5 @@
 [Technical Solution Design](Technical-Solution-Design)
    * [Tech Stack + Architecture](Tech-Stack-Architecture)  
    * [Domain Model](Domain-Model)
-   * [Contributor Predictions](Contributor-Predictions)
  
 [TODO for Production](TODO-for-Production)   
