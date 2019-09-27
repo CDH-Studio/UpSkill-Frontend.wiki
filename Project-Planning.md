@@ -4,4 +4,4 @@
 * [Minimum Viable Product](Minimum-Viable-Product)
 * [Product Backlog](Product-Backlog)
 * [Project Website Outline](Project-Website-Outline)
-* [Poster](https://github.com/CDH-Studio/skillhub/wiki/Poster)
+* [Poster](Poster)
