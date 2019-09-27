@@ -9,7 +9,7 @@ September 9th to September 20thMay 6th to May 17th
 - [X] Complete deliverables:
   - [X] Opportunity Canvas
   - [X] User Personas
-  - [X] Product Backlog (User Stories)
+  - [ ] Product Backlog (User Stories)
   - [X] Define MVP
   - [X] Solution Design
   - [X] Prototypes
