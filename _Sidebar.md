@@ -8,8 +8,8 @@
   * [User Stories](https://github.com/CDH-Studio/UpSkill/wiki/User-Stories)
   * [Minimum Viable Product](https://github.com/CDH-Studio/UpSkill/wiki/Minimum-Viable-Product)
   * [Product Backlog](todo)
-  * [Project Website Outline](todo)
-  * [Poster](todo)
+  * [Project Website Outline](Project-Website-Outline)
+  * [Poster](Poster)
 
 [Sprints](todo)
    * [Daily Standup Template](todo) 
