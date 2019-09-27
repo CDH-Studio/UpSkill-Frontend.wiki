@@ -1,17 +1,14 @@
 # Duration
 
-May 20th to May 31st
+September 23th to October 2nd
 
 # Goals
 
-* Get authentication working.
-* Start creating the layout for the Profile page.
-* Investigate (spike out) the Jira/Bitbucket integrations.
+* Set up Frontend using React and Backend using Serverless.
+* Deploy test functions to AWS.
+* Start creating the layout for the Search page.
+* Investigate the keycloak authentication (OAuth, Active Directory).
+* Retrieves users information using GEDS API.
 
 # Stories
-
-- [X] CDHSH-1: Sign up
-- [X] CDHSH-3: Login
-- [X] CDHSH-10: View profile on login
-- [X] CDHSH-14: Navigate between sections of profile
-- [X] CDHSH-16: SPIKE on Jira APIs
+...
