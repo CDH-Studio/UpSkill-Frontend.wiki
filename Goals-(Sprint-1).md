@@ -1,6 +1,6 @@
 # Duration
 
-May 6th to May 17th
+September 9th to September 20thMay 6th to May 17th
 
 # Goals
 
