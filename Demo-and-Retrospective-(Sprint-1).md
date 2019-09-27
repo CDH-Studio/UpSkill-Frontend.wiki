@@ -31,5 +31,6 @@
 
 ## Lesson Learned (To do better next time)
 
-* Setting daily/weekly goals and personal deadlines
+* Set daily/weekly goals and personal deadlines
 * Get less distracted
+* Do more sprint planning
