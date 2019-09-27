@@ -28,7 +28,5 @@
    * [Tech Stack + Architecture](Tech-Stack-Architecture)  
    * [Domain Model](Domain-Model)
    * [Contributor Predictions](Contributor-Predictions)
-
-[R&D](R&D)  
-
+ 
 [TODO for Production](TODO-for-Production)   
