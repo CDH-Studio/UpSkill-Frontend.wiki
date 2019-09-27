@@ -27,5 +27,3 @@
 [Technical Solution Design](Technical-Solution-Design)
    * [Tech Stack + Architecture](Tech-Stack-Architecture)  
    * [Domain Model](Domain-Model)
- 
-[TODO for Production](TODO-for-Production)   
