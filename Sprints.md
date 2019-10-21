@@ -19,3 +19,6 @@
 * [Sprint 7](Sprint-7)
   * [Goals](Goals-(Sprint-7))
   * [Demo and Retrospective](Demo-and-Retrospective-(Sprint-7))
+
+
+* [Demo and Retrospective Template](Demo-and-Retrospective-(Template))
