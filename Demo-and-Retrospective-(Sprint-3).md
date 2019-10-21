@@ -28,6 +28,6 @@
 * Express JS, PostgreSQL
 * OpenShift and Kubernetes (basics)
 
-## Lessons Learned:
+## Lessons Learned/To Improve:
 
-* Do more sprint planning
+* Sprint planning
