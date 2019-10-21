@@ -1,9 +1,10 @@
 # Demo
 
-**Conducted**: Friday, October 18th??
+**Conducted**: Friday, October 18th
 
 ## Notes
-* Presented the ... (features, new pages, etc...)
+* Presented the profile, login, logout, search and results pages.
+* Feedback from Mena: font size, accessibility, etc...
 
 # Retrospective
 
