@@ -10,26 +10,24 @@
 
 ## Killed It:
 
-* A
-* B
-* C
+* Profile page
+* EC2 connection (on work devices)
+* Setting up Express (backend) and Postgres (locally)
 
 
 
 ## Killed Me:
 
-* A
-* B
-* C
+* Protecting a serverless backend using Keycloak
+* Connecting to EC2 on personal laptop (Bastion host and firewall)
 
 ## Learned:
 
-* A
-* B
-* C
+* EC2, Putty and Pageant
+* New Semantic-UI components
+* Express JS, PostgreSQL
+* OpenShift and Kubernetes (basics)
 
 ## Lessons Learned:
 
-* A
-* B
-* C
+* Do more sprint planning
