@@ -1,36 +1,35 @@
 # Demo
 
-**Conducted**: Day, Month XXth
+**Conducted**: Tuesday, November 5th
 
 ## Notes
-* Presented ... (new pages, functionalities, etc.)
-* B
-* C
+* Presented the Employee Profile Page to HRB participants.
+* HRB feedbacks (see Teams)
 
 # Retrospective
 
 ## Killed It:
 
-* A
-* B
-* C
-
-
+* Database Model
+* Protecting web routes with Keycloak
+* The Employee Profile Page (view, edit)
 
 ## Killed Me:
 
-* A
-* B
-* C
+* Feathers js
+* Changing requirements
+* Deleting AWS services (tags) 
 
 ## Learned:
 
-* A
-* B
-* C
+* Semantic-UI Theming
+* Axios
+* Postman
+* Feathers
+* Sequelize (migrations, seeders, model association)
+* PostgreSQL
 
 ## Lessons Learned:
 
-* A
-* B
-* C
+* Plan out design in advance
+* Keep testing in mind
