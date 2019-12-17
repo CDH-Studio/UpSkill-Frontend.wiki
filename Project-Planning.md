@@ -3,4 +3,3 @@
 * [User Stories](User-Stories)
 * [Minimum Viable Product](Minimum-Viable-Product)
 * [Project Website Outline](Project-Website-Outline)
-* [Poster](Poster)
