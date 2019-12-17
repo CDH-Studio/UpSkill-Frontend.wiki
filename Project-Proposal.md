@@ -6,7 +6,7 @@ Any ISED employee will be able to login to Upskill with their windows credential
 
 # Motivation
 
-* TODO
+HR have a lot of interest in the web app due to his potential. We would like to see how far we can take it.
 
 # Benefits
 This system would be able to help the department in multiple ways.
@@ -16,8 +16,10 @@ This system would be able to help the department in multiple ways.
 * Develop your skills by connecting with people open to sharing the knowledge you need.
 
 # Risks
+There are a number of potential risks with a project of this type.
 
-* TODO
+* The usage of external APIs require that those APIs stay consistent and functional. Or else it would degrade the user experience.
+* There are risks using an external authentication server such as Keycloak (the development server can be instable sometimes)
 
 # Alternatives
 
