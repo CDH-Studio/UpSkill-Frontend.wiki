@@ -27,6 +27,6 @@
 
 # Diagram
 
-![Upskill Screenshot](docs/wikiFiles/database-schema.png?raw=true)
+![Upskill Screenshot](![upskill database schema](https://github.com/CDH-Studio/UpSkill/blob/development/docs/wikiFiles/opportunity%20canvas%20template.jpg))
 
 
