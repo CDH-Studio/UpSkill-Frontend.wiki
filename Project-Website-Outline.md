@@ -25,19 +25,17 @@ Allow employees a way to find people who may be able to provide insight on an is
 
 ### Frontend
 
-* AWS Amplify
 * React
 * Semantic-UI
 
 ### Backend
 
-* AWS Lambda
-* Node + Serverless
-* AWS DynamoDB
+* Node + Express
+* PostgreSQL
 
 ### Infrastructure
 
-* Amazon web services
+* Openshift
 * GitLab CI/CD
 
 # Timeline
