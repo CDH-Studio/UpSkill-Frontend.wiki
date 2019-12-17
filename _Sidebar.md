@@ -20,7 +20,6 @@
    * [Final Week](Final-Week)
 
 [UI Concepts](UI-Concepts)
-   * [Process Flow Diagram](Process-Flow-Diagram) 
    * [Prototype](Prototype)
 
 [Technical Solution Design](Technical-Solution-Design)
