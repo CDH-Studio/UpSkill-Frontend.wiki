@@ -27,6 +27,6 @@
 
 # Diagram
 
-(![upskill database schema](https://github.com/CDH-Studio/UpSkill/blob/development/docs/wikiFiles/database-schema.png)
+![upskill database schema](https://github.com/CDH-Studio/UpSkill/blob/development/docs/wikiFiles/database-schema.png)
 
 
