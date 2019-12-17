@@ -27,6 +27,6 @@
 
 # Diagram
 
-Todo: Add diagram here...
+![Upskill Screenshot](docs/wikiFiles/database-schema.png?raw=true)
 
 
