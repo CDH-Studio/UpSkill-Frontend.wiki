@@ -20,7 +20,7 @@
    * [Final Week](Final-Week)
 
 [UI Concepts](UI-Concepts)
-   * [Prototype](Mockups)
+   * [Mockups](Mockups)
 
 [Technical Solution Design](Technical-Solution-Design)
    * [Tech Stack + Architecture](Tech-Stack-Architecture)  
