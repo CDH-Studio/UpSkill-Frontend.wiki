@@ -27,4 +27,6 @@
    * [Domain Model](Domain-Model)
 
 [Developer Start Guide](Developer-Start-Guide)
-   * [Useful Links](Useful-Links)  
+   * [Useful Links](Useful-Links)
+
+[Importing MyGCHR Data](Importing-MyGCHR-Data)
